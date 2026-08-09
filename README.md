@@ -1,3 +1,5 @@
+
+
 # OneMap Slicer
 
 Extract 3D building models from Singapore and export them as print-ready files for your 3D printer.
@@ -238,13 +240,13 @@ Delete this folder to clear the cache.
 
 2. **Scale selection**: At 1:1000 scale, a 200m tall building becomes 200mm (about 8 inches)
 
-2. **Supports**: Most buildings will need supports for overhangs
+3. **Supports**: Most buildings will need supports for overhangs
 
-3. **Orientation**: Buildings typically export upright, which is usually the best print orientation
+4. **Orientation**: Buildings typically export upright, which is usually the best print orientation
 
-4. **Infill**: 10-15% infill works well for display models
+5. **Infill**: 10-15% infill works well for display models
 
-5. **Layer height**: 0.2mm works well; use 0.12mm for finer architectural details
+6. **Layer height**: 0.2mm works well; use 0.12mm for finer architectural details
 
 ## Attribution
 
